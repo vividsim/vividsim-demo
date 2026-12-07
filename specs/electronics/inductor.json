@@ -1,0 +1,123 @@
+{
+  "labType": "electronics",
+  "schemaVersion": 1,
+  "editable": [
+    {
+      "key": "inductance",
+      "label": "Inductance",
+      "unit": "mH",
+      "min": 0.000001,
+      "max": 1,
+      "log": true,
+      "displayScale": 1000
+    },
+    {
+      "key": "ratedCurrentA",
+      "label": "Current rating",
+      "unit": "A",
+      "min": 0.05,
+      "max": 10,
+      "step": 0.05
+    }
+  ],
+  "pins": [
+    {
+      "name": "a",
+      "at": [
+        -8,
+        -9,
+        0
+      ]
+    },
+    {
+      "name": "b",
+      "at": [
+        8,
+        -9,
+        0
+      ]
+    }
+  ],
+  "status": "verified",
+  "id": "inductor",
+  "kind": "component",
+  "name": "Inductor",
+  "category": "Passive",
+  "subtitle": "1 mH",
+  "parts": [
+    {
+      "name": "Core",
+      "shape": "torus",
+      "at": [
+        0,
+        4,
+        0
+      ],
+      "color": "#3b3b3b",
+      "layer": 1,
+      "radius": 8,
+      "tube": 3.5,
+      "description": "A ferrite ring concentrates the magnetic field."
+    },
+    {
+      "name": "Winding",
+      "shape": "torus",
+      "at": [
+        0,
+        4,
+        0
+      ],
+      "color": "#c27a3b",
+      "layer": 2,
+      "radius": 8,
+      "tube": 4.4,
+      "metal": 0.6,
+      "opacity": 0.85,
+      "description": "Turns of copper wire. More turns means more inductance."
+    },
+    {
+      "name": "Lead A",
+      "shape": "cylinder",
+      "at": [
+        -8,
+        -4,
+        0
+      ],
+      "color": "#b8b8b8",
+      "layer": 0,
+      "radius": 0.6,
+      "height": 10,
+      "metal": 0.9
+    },
+    {
+      "name": "Lead B",
+      "shape": "cylinder",
+      "at": [
+        8,
+        -4,
+        0
+      ],
+      "color": "#b8b8b8",
+      "layer": 0,
+      "radius": 0.6,
+      "height": 10,
+      "metal": 0.9
+    }
+  ],
+  "model": {
+    "type": "inductor",
+    "inductance": 0.001,
+    "ratedCurrentA": 1,
+    "dcr": 0.1
+  },
+  "info": {
+    "summary": "Stores energy in a magnetic field and resists changes in current.",
+    "uses": [
+      "Filtering",
+      "Switching power supplies",
+      "Tuned circuits"
+    ],
+    "howItWorks": "A changing current creates a changing magnetic field that induces a voltage opposing the change: V = L × dI/dt.",
+    "howToUse": "Put it in series with a resistor and switch a source on. Current ramps up gradually instead of jumping."
+  }
+}

@@ -1,0 +1,163 @@
+{
+  "labType": "electronics",
+  "schemaVersion": 1,
+  "editable": [
+    {
+      "key": "amplitude",
+      "label": "Amplitude",
+      "unit": "V",
+      "min": 0,
+      "max": 20,
+      "step": 0.1
+    },
+    {
+      "key": "frequency",
+      "label": "Frequency",
+      "unit": "Hz",
+      "min": 1,
+      "max": 1000000,
+      "log": true
+    },
+    {
+      "key": "offset",
+      "label": "DC offset",
+      "unit": "V",
+      "min": -10,
+      "max": 10,
+      "step": 0.1
+    }
+  ],
+  "pins": [
+    {
+      "name": "+",
+      "at": [
+        -16,
+        6,
+        24
+      ],
+      "polarity": "+"
+    },
+    {
+      "name": "-",
+      "at": [
+        -4,
+        6,
+        24
+      ],
+      "polarity": "-"
+    }
+  ],
+  "status": "verified",
+  "id": "function-generator",
+  "kind": "component",
+  "name": "Function generator",
+  "category": "Source",
+  "subtitle": "1 kHz",
+  "parts": [
+    {
+      "name": "Housing",
+      "shape": "box",
+      "at": [
+        0,
+        12,
+        0
+      ],
+      "color": "#0f766e",
+      "layer": 1,
+      "size": [
+        60,
+        24,
+        40
+      ],
+      "description": "A bench source producing sine, square and triangle waves."
+    },
+    {
+      "name": "Screen",
+      "shape": "plate",
+      "at": [
+        -8,
+        16,
+        20.3
+      ],
+      "color": "#052e16",
+      "layer": 2,
+      "size": [
+        26,
+        9,
+        1
+      ]
+    },
+    {
+      "name": "Dial",
+      "shape": "cylinder",
+      "at": [
+        18,
+        14,
+        22
+      ],
+      "color": "#0f172a",
+      "layer": 2,
+      "radius": 5,
+      "height": 4,
+      "rotate": [
+        90,
+        0,
+        0
+      ]
+    },
+    {
+      "name": "Output +",
+      "shape": "cylinder",
+      "at": [
+        -16,
+        6,
+        20
+      ],
+      "color": "#dc2626",
+      "layer": 3,
+      "radius": 3,
+      "height": 4,
+      "rotate": [
+        90,
+        0,
+        0
+      ],
+      "metal": 0.4
+    },
+    {
+      "name": "Output -",
+      "shape": "cylinder",
+      "at": [
+        -4,
+        6,
+        20
+      ],
+      "color": "#111111",
+      "layer": 3,
+      "radius": 3,
+      "height": 4,
+      "rotate": [
+        90,
+        0,
+        0
+      ],
+      "metal": 0.4
+    }
+  ],
+  "model": {
+    "type": "function-gen",
+    "waveform": "sine",
+    "amplitude": 5,
+    "frequency": 1000,
+    "offset": 0,
+    "outputResistance": 50
+  },
+  "info": {
+    "summary": "Produces a repeating voltage waveform of chosen shape, amplitude and frequency.",
+    "uses": [
+      "Testing filters and amplifiers",
+      "Studying AC behaviour"
+    ],
+    "howToUse": "Connect its output across a circuit and view the result on the oscilloscope."
+  }
+}

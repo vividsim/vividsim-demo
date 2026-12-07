@@ -1,0 +1,40 @@
+{
+  "labType": "structural",
+  "schemaVersion": 1,
+  "editable": [],
+  "pins": [],
+  "status": "verified",
+  "id": "strain-gauge",
+  "kind": "instrument",
+  "name": "Strain gauge",
+  "category": "Instrument",
+  "parts": [
+    {
+      "name": "Foil",
+      "shape": "plate",
+      "at": [
+        0,
+        0,
+        0
+      ],
+      "color": "#f59e0b",
+      "layer": 1,
+      "size": [
+        80,
+        4,
+        40
+      ],
+      "description": "A foil grid that changes resistance as it stretches."
+    }
+  ],
+  "model": {
+    "type": "strain-gauge"
+  },
+  "info": {
+    "summary": "Reads stress and strain in a member.",
+    "uses": [
+      "Finding the most loaded member"
+    ],
+    "howToUse": "Pick it, then tap a member."
+  }
+}

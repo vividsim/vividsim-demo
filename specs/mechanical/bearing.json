@@ -1,0 +1,82 @@
+{
+  "labType": "mechanical",
+  "schemaVersion": 1,
+  "editable": [
+    {
+      "key": "frictionTorque",
+      "label": "Friction torque",
+      "unit": "N·m",
+      "min": 0,
+      "max": 1,
+      "step": 0.005
+    }
+  ],
+  "pins": [
+    {
+      "name": "shaft",
+      "at": [
+        0,
+        0,
+        0
+      ]
+    }
+  ],
+  "status": "verified",
+  "id": "bearing",
+  "kind": "component",
+  "name": "Bearing",
+  "category": "Support",
+  "parts": [
+    {
+      "name": "Outer race",
+      "shape": "torus",
+      "at": [
+        0,
+        0,
+        0
+      ],
+      "color": "#94a3b8",
+      "layer": 1,
+      "radius": 14,
+      "tube": 4,
+      "rotate": [
+        90,
+        0,
+        0
+      ],
+      "metal": 0.9,
+      "description": "Supports the shaft and reduces friction."
+    },
+    {
+      "name": "Inner race",
+      "shape": "torus",
+      "at": [
+        0,
+        0,
+        0
+      ],
+      "color": "#cbd5e1",
+      "layer": 2,
+      "radius": 8,
+      "tube": 2.5,
+      "rotate": [
+        90,
+        0,
+        0
+      ],
+      "metal": 0.9
+    }
+  ],
+  "model": {
+    "type": "bearing",
+    "frictionTorque": 0.01
+  },
+  "info": {
+    "summary": "Supports a rotating shaft and adds a small friction loss.",
+    "uses": [
+      "Supporting shafts",
+      "Studying losses"
+    ],
+    "howToUse": "Attach to a shaft and see how much torque is lost."
+  }
+}

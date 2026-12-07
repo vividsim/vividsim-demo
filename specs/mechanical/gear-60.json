@@ -1,0 +1,98 @@
+{
+  "labType": "mechanical",
+  "schemaVersion": 1,
+  "editable": [
+    {
+      "key": "module",
+      "label": "Module",
+      "unit": "mm",
+      "min": 0.5,
+      "max": 4,
+      "step": 0.5
+    }
+  ],
+  "pins": [
+    {
+      "name": "shaft",
+      "at": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "name": "mesh",
+      "at": [
+        45,
+        0,
+        0
+      ]
+    }
+  ],
+  "status": "verified",
+  "id": "gear-60",
+  "kind": "component",
+  "name": "Gear 60T",
+  "category": "Transmission",
+  "subtitle": "60 teeth",
+  "parts": [
+    {
+      "name": "Gear body",
+      "shape": "gear",
+      "at": [
+        0,
+        0,
+        0
+      ],
+      "color": "#b45309",
+      "layer": 1,
+      "radius": 45,
+      "height": 10,
+      "teeth": 60,
+      "rotate": [
+        90,
+        0,
+        0
+      ],
+      "metal": 0.6,
+      "description": "Teeth mesh with another gear so motion passes between shafts."
+    },
+    {
+      "name": "Hub",
+      "shape": "cylinder",
+      "at": [
+        0,
+        0,
+        0
+      ],
+      "color": "#cbd5e1",
+      "layer": 2,
+      "radius": 4,
+      "height": 14,
+      "rotate": [
+        90,
+        0,
+        0
+      ],
+      "metal": 0.9,
+      "description": "The hub is fixed to the shaft."
+    }
+  ],
+  "model": {
+    "type": "gear",
+    "teeth": 60,
+    "module": 1.5,
+    "faceWidth": 10,
+    "inertia": 0.00001
+  },
+  "info": {
+    "summary": "A spur gear with 60 teeth. Meshing two gears changes speed and torque by the ratio of their teeth.",
+    "uses": [
+      "Reducing speed to gain torque",
+      "Reversing direction",
+      "Transmitting power between shafts"
+    ],
+    "howItWorks": "Speed ratio is −z₁ ÷ z₂. Torque scales inversely, minus about 2% loss per mesh.",
+    "howToUse": "Place two gears so their centre distance is (z₁ + z₂) × module ÷ 2, then connect them with a mate."
+  }
+}

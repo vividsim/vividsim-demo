@@ -1,0 +1,64 @@
+{
+  "labType": "mechanical",
+  "schemaVersion": 1,
+  "editable": [
+    {
+      "key": "torque",
+      "label": "Resisting torque",
+      "unit": "N·m",
+      "min": 0,
+      "max": 20,
+      "step": 0.1
+    }
+  ],
+  "pins": [
+    {
+      "name": "shaft",
+      "at": [
+        0,
+        0,
+        0
+      ]
+    }
+  ],
+  "status": "verified",
+  "id": "load-torque",
+  "kind": "component",
+  "name": "Load",
+  "category": "Load",
+  "subtitle": "0.5 N·m",
+  "parts": [
+    {
+      "name": "Drum",
+      "shape": "cylinder",
+      "at": [
+        0,
+        0,
+        0
+      ],
+      "color": "#7f1d1d",
+      "layer": 1,
+      "radius": 18,
+      "height": 30,
+      "rotate": [
+        90,
+        0,
+        0
+      ],
+      "description": "A resisting load such as a pump or conveyor."
+    }
+  ],
+  "model": {
+    "type": "load-torque",
+    "torque": 0.5,
+    "viscous": 0
+  },
+  "info": {
+    "summary": "Applies a resisting torque to a shaft.",
+    "uses": [
+      "Loading a motor",
+      "Testing gear overload"
+    ],
+    "howToUse": "Connect to the output shaft and raise the torque until something overloads."
+  }
+}

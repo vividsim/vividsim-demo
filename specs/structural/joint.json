@@ -1,0 +1,48 @@
+{
+  "labType": "structural",
+  "schemaVersion": 1,
+  "editable": [],
+  "pins": [
+    {
+      "name": "j",
+      "at": [
+        0,
+        0,
+        0
+      ]
+    }
+  ],
+  "status": "verified",
+  "id": "joint",
+  "kind": "component",
+  "name": "Joint",
+  "category": "Structure",
+  "subtitle": "Node",
+  "parts": [
+    {
+      "name": "Pin",
+      "shape": "sphere",
+      "at": [
+        0,
+        0,
+        0
+      ],
+      "color": "#475569",
+      "layer": 0,
+      "radius": 40,
+      "metal": 0.6,
+      "description": "A pinned connection where members meet."
+    }
+  ],
+  "model": {
+    "type": "joint"
+  },
+  "info": {
+    "summary": "A node where members meet and loads or supports are attached.",
+    "uses": [
+      "Corners of trusses and frames"
+    ],
+    "howItWorks": "Forces on the joint balance. The solver finds how far each joint moves.",
+    "howToUse": "Place joints, then draw members between them."
+  }
+}

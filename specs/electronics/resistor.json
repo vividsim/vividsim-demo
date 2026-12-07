@@ -1,0 +1,196 @@
+{
+  "labType": "electronics",
+  "schemaVersion": 1,
+  "editable": [
+    {
+      "key": "resistance",
+      "label": "Resistance",
+      "unit": "Ω",
+      "min": 1,
+      "max": 10000000,
+      "series": "E12",
+      "log": true
+    },
+    {
+      "key": "ratedPowerW",
+      "label": "Power rating",
+      "unit": "W",
+      "min": 0.05,
+      "max": 10,
+      "step": 0.05
+    }
+  ],
+  "pins": [
+    {
+      "name": "a",
+      "at": [
+        -20,
+        0,
+        0
+      ]
+    },
+    {
+      "name": "b",
+      "at": [
+        20,
+        0,
+        0
+      ]
+    }
+  ],
+  "status": "verified",
+  "id": "resistor",
+  "kind": "component",
+  "name": "Resistor",
+  "category": "Passive",
+  "subtitle": "1 kΩ",
+  "parts": [
+    {
+      "name": "Body",
+      "shape": "cylinder",
+      "at": [
+        0,
+        0,
+        0
+      ],
+      "color": "#d9b38c",
+      "layer": 1,
+      "radius": 3,
+      "height": 14,
+      "rotate": [
+        0,
+        0,
+        90
+      ],
+      "description": "A ceramic body with a carbon or metal film that resists current."
+    },
+    {
+      "name": "Band 1",
+      "shape": "cylinder",
+      "at": [
+        -4.5,
+        0,
+        0
+      ],
+      "color": "#7b3f00",
+      "layer": 2,
+      "radius": 3.2,
+      "height": 1.6,
+      "rotate": [
+        0,
+        0,
+        90
+      ]
+    },
+    {
+      "name": "Band 2",
+      "shape": "cylinder",
+      "at": [
+        -1.5,
+        0,
+        0
+      ],
+      "color": "#111111",
+      "layer": 2,
+      "radius": 3.2,
+      "height": 1.6,
+      "rotate": [
+        0,
+        0,
+        90
+      ]
+    },
+    {
+      "name": "Band 3",
+      "shape": "cylinder",
+      "at": [
+        1.5,
+        0,
+        0
+      ],
+      "color": "#d62d20",
+      "layer": 2,
+      "radius": 3.2,
+      "height": 1.6,
+      "rotate": [
+        0,
+        0,
+        90
+      ],
+      "description": "The coloured bands encode the resistance value."
+    },
+    {
+      "name": "Band 4",
+      "shape": "cylinder",
+      "at": [
+        5,
+        0,
+        0
+      ],
+      "color": "#d4af37",
+      "layer": 2,
+      "radius": 3.2,
+      "height": 1.6,
+      "rotate": [
+        0,
+        0,
+        90
+      ]
+    },
+    {
+      "name": "Lead A",
+      "shape": "cylinder",
+      "at": [
+        -13,
+        0,
+        0
+      ],
+      "color": "#b8b8b8",
+      "layer": 0,
+      "radius": 0.6,
+      "height": 14,
+      "rotate": [
+        0,
+        0,
+        90
+      ],
+      "metal": 0.9,
+      "description": "A thin metal lead that connects the part to the circuit."
+    },
+    {
+      "name": "Lead B",
+      "shape": "cylinder",
+      "at": [
+        13,
+        0,
+        0
+      ],
+      "color": "#b8b8b8",
+      "layer": 0,
+      "radius": 0.6,
+      "height": 14,
+      "rotate": [
+        0,
+        0,
+        90
+      ],
+      "metal": 0.9
+    }
+  ],
+  "model": {
+    "type": "resistor",
+    "resistance": 1000,
+    "ratedPowerW": 0.25
+  },
+  "info": {
+    "summary": "Limits current and divides voltage. Its resistance is the ratio of voltage across it to current through it.",
+    "uses": [
+      "Limiting current through an LED",
+      "Voltage dividers",
+      "Pull-up and pull-down resistors",
+      "Setting gain and time constants"
+    ],
+    "howItWorks": "Resistance turns electrical energy into heat. Ohm's law gives V = I × R. Power dissipated is P = I² × R, and the part burns out if that exceeds its rating.",
+    "howToUse": "Place it in series with the part whose current you want to limit. Check the power rating when the current is high."
+  }
+}

@@ -1,0 +1,157 @@
+{
+  "labType": "electronics",
+  "schemaVersion": 1,
+  "editable": [
+    {
+      "key": "wiper",
+      "label": "Wiper position",
+      "unit": "",
+      "min": 0,
+      "max": 1,
+      "step": 0.01
+    },
+    {
+      "key": "resistance",
+      "label": "Total resistance",
+      "unit": "Ω",
+      "min": 100,
+      "max": 1000000,
+      "series": "E12",
+      "log": true
+    }
+  ],
+  "pins": [
+    {
+      "name": "a",
+      "at": [
+        -5,
+        -8,
+        0
+      ]
+    },
+    {
+      "name": "w",
+      "at": [
+        0,
+        -8,
+        4
+      ]
+    },
+    {
+      "name": "b",
+      "at": [
+        5,
+        -8,
+        0
+      ]
+    }
+  ],
+  "status": "verified",
+  "id": "potentiometer",
+  "kind": "component",
+  "name": "Potentiometer",
+  "category": "Passive",
+  "subtitle": "10 kΩ",
+  "parts": [
+    {
+      "name": "Body",
+      "shape": "cylinder",
+      "at": [
+        0,
+        3,
+        0
+      ],
+      "color": "#2563eb",
+      "layer": 1,
+      "radius": 8,
+      "height": 6,
+      "description": "A resistive track with a sliding contact."
+    },
+    {
+      "name": "Shaft",
+      "shape": "cylinder",
+      "at": [
+        0,
+        11,
+        0
+      ],
+      "color": "#9aa0a6",
+      "layer": 2,
+      "radius": 3,
+      "height": 10,
+      "metal": 0.8
+    },
+    {
+      "name": "Knob",
+      "shape": "cylinder",
+      "at": [
+        0,
+        19,
+        0
+      ],
+      "color": "#0f172a",
+      "layer": 3,
+      "radius": 7,
+      "height": 6,
+      "description": "Turning it moves the wiper along the track."
+    },
+    {
+      "name": "Pin a",
+      "shape": "cylinder",
+      "at": [
+        -5,
+        -4,
+        0
+      ],
+      "color": "#b8b8b8",
+      "layer": 0,
+      "radius": 0.7,
+      "height": 8,
+      "metal": 0.9
+    },
+    {
+      "name": "Pin w",
+      "shape": "cylinder",
+      "at": [
+        0,
+        -4,
+        4
+      ],
+      "color": "#b8b8b8",
+      "layer": 0,
+      "radius": 0.7,
+      "height": 8,
+      "metal": 0.9
+    },
+    {
+      "name": "Pin b",
+      "shape": "cylinder",
+      "at": [
+        5,
+        -4,
+        0
+      ],
+      "color": "#b8b8b8",
+      "layer": 0,
+      "radius": 0.7,
+      "height": 8,
+      "metal": 0.9
+    }
+  ],
+  "model": {
+    "type": "potentiometer",
+    "resistance": 10000,
+    "wiper": 0.5,
+    "ratedPowerW": 0.5
+  },
+  "info": {
+    "summary": "A variable resistor with three terminals. Used as an adjustable voltage divider.",
+    "uses": [
+      "Volume and brightness controls",
+      "Adjustable voltage dividers",
+      "Sensors and calibration"
+    ],
+    "howItWorks": "The wiper taps along a resistive track. Voltage at the wiper is between the voltages on the two ends, in proportion to its position.",
+    "howToUse": "Put the supply across a and b and measure the wiper pin with a voltmeter as you move it."
+  }
+}

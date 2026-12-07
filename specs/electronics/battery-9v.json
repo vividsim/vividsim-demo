@@ -1,0 +1,118 @@
+{
+  "labType": "electronics",
+  "schemaVersion": 1,
+  "editable": [
+    {
+      "key": "voltage",
+      "label": "Voltage",
+      "unit": "V",
+      "min": 1.5,
+      "max": 24,
+      "step": 0.5
+    }
+  ],
+  "pins": [
+    {
+      "name": "+",
+      "at": [
+        0,
+        29,
+        8
+      ],
+      "polarity": "+"
+    },
+    {
+      "name": "-",
+      "at": [
+        0,
+        29,
+        -8
+      ],
+      "polarity": "-"
+    }
+  ],
+  "status": "verified",
+  "id": "battery-9v",
+  "kind": "component",
+  "name": "9 V battery",
+  "category": "Source",
+  "subtitle": "9 V",
+  "parts": [
+    {
+      "name": "Case",
+      "shape": "box",
+      "at": [
+        0,
+        13,
+        0
+      ],
+      "color": "#1d4ed8",
+      "layer": 1,
+      "size": [
+        17,
+        26,
+        48
+      ],
+      "description": "The steel can holds six small cells in series."
+    },
+    {
+      "name": "Label",
+      "shape": "plate",
+      "at": [
+        0,
+        20,
+        0
+      ],
+      "color": "#111827",
+      "layer": 2,
+      "size": [
+        17.4,
+        12,
+        49
+      ]
+    },
+    {
+      "name": "Positive terminal",
+      "shape": "cylinder",
+      "at": [
+        0,
+        27.5,
+        8
+      ],
+      "color": "#9aa0a6",
+      "layer": 3,
+      "radius": 4,
+      "height": 3,
+      "metal": 0.9
+    },
+    {
+      "name": "Negative terminal",
+      "shape": "cylinder",
+      "at": [
+        0,
+        27.5,
+        -8
+      ],
+      "color": "#9aa0a6",
+      "layer": 3,
+      "radius": 4.6,
+      "height": 3,
+      "metal": 0.9
+    }
+  ],
+  "model": {
+    "type": "battery",
+    "voltage": 9,
+    "internalResistance": 1.5,
+    "maxCurrentA": 0.5
+  },
+  "info": {
+    "summary": "A fixed voltage source with some internal resistance, so its voltage sags under heavy load.",
+    "uses": [
+      "Powering small circuits",
+      "Studying internal resistance"
+    ],
+    "howItWorks": "Chemical reactions push charge between the terminals. Internal resistance in series makes the terminal voltage fall as current rises.",
+    "howToUse": "Connect + and − to the circuit. A short circuit draws large current and the battery is faulted."
+  }
+}

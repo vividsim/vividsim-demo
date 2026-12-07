@@ -1,0 +1,120 @@
+{
+  "labType": "electronics",
+  "schemaVersion": 1,
+  "editable": [
+    {
+      "key": "capacitance",
+      "label": "Capacitance",
+      "unit": "µF",
+      "min": 1e-12,
+      "max": 0.001,
+      "log": true,
+      "series": "E6",
+      "displayScale": 1000000
+    },
+    {
+      "key": "maxVoltage",
+      "label": "Voltage rating",
+      "unit": "V",
+      "min": 6,
+      "max": 500
+    }
+  ],
+  "pins": [
+    {
+      "name": "a",
+      "at": [
+        -2.5,
+        -15,
+        0
+      ]
+    },
+    {
+      "name": "b",
+      "at": [
+        2.5,
+        -15,
+        0
+      ]
+    }
+  ],
+  "status": "verified",
+  "id": "capacitor",
+  "kind": "component",
+  "name": "Capacitor",
+  "category": "Passive",
+  "subtitle": "1 µF",
+  "parts": [
+    {
+      "name": "Dielectric body",
+      "shape": "cylinder",
+      "at": [
+        0,
+        0,
+        0
+      ],
+      "color": "#e6a23c",
+      "layer": 1,
+      "radius": 5,
+      "height": 3,
+      "description": "A ceramic disc with two plates on either side that stores charge."
+    },
+    {
+      "name": "Coating",
+      "shape": "sphere",
+      "at": [
+        0,
+        3,
+        0
+      ],
+      "color": "#e08a1e",
+      "layer": 2,
+      "radius": 5.2
+    },
+    {
+      "name": "Lead A",
+      "shape": "cylinder",
+      "at": [
+        -2.5,
+        -8,
+        0
+      ],
+      "color": "#b8b8b8",
+      "layer": 0,
+      "radius": 0.6,
+      "height": 14,
+      "metal": 0.9
+    },
+    {
+      "name": "Lead B",
+      "shape": "cylinder",
+      "at": [
+        2.5,
+        -8,
+        0
+      ],
+      "color": "#b8b8b8",
+      "layer": 0,
+      "radius": 0.6,
+      "height": 14,
+      "metal": 0.9
+    }
+  ],
+  "model": {
+    "type": "capacitor",
+    "capacitance": 0.000001,
+    "maxVoltage": 50,
+    "esr": 0.01
+  },
+  "info": {
+    "summary": "Stores energy in an electric field. It blocks steady DC but passes changes.",
+    "uses": [
+      "Smoothing and decoupling power rails",
+      "Timing with a resistor",
+      "Filtering signals",
+      "Blocking DC between stages"
+    ],
+    "howItWorks": "Charge builds on the plates as voltage rises. Current through it is I = C × dV/dt, so a steady voltage draws no current.",
+    "howToUse": "Pair it with a resistor to build an RC circuit and watch the voltage rise on the oscilloscope. Stay below the voltage rating."
+  }
+}

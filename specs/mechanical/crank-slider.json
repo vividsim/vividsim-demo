@@ -1,0 +1,103 @@
+{
+  "labType": "mechanical",
+  "schemaVersion": 1,
+  "editable": [
+    {
+      "key": "crankRadius",
+      "label": "Crank radius",
+      "unit": "mm",
+      "min": 5,
+      "max": 60
+    },
+    {
+      "key": "rodLength",
+      "label": "Rod length",
+      "unit": "mm",
+      "min": 40,
+      "max": 200
+    }
+  ],
+  "pins": [
+    {
+      "name": "shaft",
+      "at": [
+        0,
+        0,
+        0
+      ]
+    }
+  ],
+  "status": "verified",
+  "id": "crank-slider",
+  "kind": "component",
+  "name": "Crank and slider",
+  "category": "Linkage",
+  "parts": [
+    {
+      "name": "Crank",
+      "shape": "box",
+      "at": [
+        10,
+        0,
+        0
+      ],
+      "color": "#b45309",
+      "layer": 1,
+      "size": [
+        20,
+        6,
+        6
+      ],
+      "description": "The crank turns a rotation into a push and pull."
+    },
+    {
+      "name": "Rod",
+      "shape": "box",
+      "at": [
+        60,
+        0,
+        8
+      ],
+      "color": "#94a3b8",
+      "layer": 2,
+      "size": [
+        80,
+        5,
+        5
+      ],
+      "metal": 0.7
+    },
+    {
+      "name": "Slider",
+      "shape": "box",
+      "at": [
+        100,
+        0,
+        8
+      ],
+      "color": "#334155",
+      "layer": 3,
+      "size": [
+        20,
+        16,
+        16
+      ],
+      "description": "The slider moves back and forth in a straight line."
+    }
+  ],
+  "model": {
+    "type": "crank-slider",
+    "crankRadius": 20,
+    "rodLength": 80
+  },
+  "info": {
+    "summary": "Converts rotation into back-and-forth motion, like a piston and crank.",
+    "uses": [
+      "Engines",
+      "Pumps",
+      "Presses"
+    ],
+    "howItWorks": "Slider position follows x = r cos θ + √(L² − r² sin² θ). Stroke is twice the crank radius.",
+    "howToUse": "Connect the crank pin to a rotating shaft and read the slider position."
+  }
+}

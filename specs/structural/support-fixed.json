@@ -1,0 +1,75 @@
+{
+  "labType": "structural",
+  "schemaVersion": 1,
+  "editable": [
+    {
+      "key": "settlementY",
+      "label": "Settlement",
+      "unit": "m",
+      "min": -0.05,
+      "max": 0,
+      "step": 0.001
+    }
+  ],
+  "pins": [
+    {
+      "name": "base",
+      "at": [
+        0,
+        0,
+        0
+      ]
+    }
+  ],
+  "status": "verified",
+  "id": "support-fixed",
+  "kind": "component",
+  "name": "Fixed support",
+  "category": "Support",
+  "parts": [
+    {
+      "name": "Wedge",
+      "shape": "cone",
+      "at": [
+        0,
+        -70,
+        0
+      ],
+      "color": "#7c3aed",
+      "layer": 1,
+      "radius": 90,
+      "height": 140,
+      "description": "The support body."
+    },
+    {
+      "name": "Base plate",
+      "shape": "box",
+      "at": [
+        0,
+        -150,
+        0
+      ],
+      "color": "#64748b",
+      "layer": 2,
+      "size": [
+        220,
+        20,
+        100
+      ],
+      "description": "The foundation it is anchored to."
+    }
+  ],
+  "model": {
+    "type": "support",
+    "kind": "fixed",
+    "settlementY": 0
+  },
+  "info": {
+    "summary": "Prevents movement in both directions and rotation.",
+    "uses": [
+      "Anchoring a structure to the ground"
+    ],
+    "howItWorks": "Supports provide reaction forces. The solver reports them as arrows.",
+    "howToUse": "Attach it to a joint with a mate connection."
+  }
+}

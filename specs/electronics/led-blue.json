@@ -1,0 +1,149 @@
+{
+  "labType": "electronics",
+  "schemaVersion": 1,
+  "editable": [
+    {
+      "key": "ratedCurrentA",
+      "label": "Rated current",
+      "unit": "mA",
+      "min": 0.005,
+      "max": 0.1,
+      "step": 0.005,
+      "displayScale": 1000
+    }
+  ],
+  "pins": [
+    {
+      "name": "A",
+      "at": [
+        -2.5,
+        -16,
+        0
+      ],
+      "polarity": "+"
+    },
+    {
+      "name": "K",
+      "at": [
+        2.5,
+        -14,
+        0
+      ],
+      "polarity": "-"
+    }
+  ],
+  "status": "verified",
+  "id": "led-blue",
+  "kind": "component",
+  "name": "Blue LED",
+  "category": "Semiconductor",
+  "subtitle": "20 mA",
+  "parts": [
+    {
+      "name": "Lens dome",
+      "shape": "sphere",
+      "at": [
+        0,
+        8,
+        0
+      ],
+      "color": "#2563eb",
+      "layer": 3,
+      "radius": 5,
+      "opacity": 0.8,
+      "description": "The clear epoxy dome shapes and spreads the light."
+    },
+    {
+      "name": "Lens base",
+      "shape": "cylinder",
+      "at": [
+        0,
+        4,
+        0
+      ],
+      "color": "#2563eb",
+      "layer": 3,
+      "radius": 5,
+      "height": 8,
+      "opacity": 0.8
+    },
+    {
+      "name": "Rim",
+      "shape": "cylinder",
+      "at": [
+        0,
+        0.6,
+        0
+      ],
+      "color": "#2563eb",
+      "layer": 2,
+      "radius": 5.8,
+      "height": 1.2,
+      "opacity": 0.9,
+      "description": "The flat edge on the rim marks the cathode side."
+    },
+    {
+      "name": "Anvil and post",
+      "shape": "box",
+      "at": [
+        2,
+        3,
+        0
+      ],
+      "color": "#9aa0a6",
+      "layer": 1,
+      "size": [
+        2,
+        5,
+        0.6
+      ],
+      "metal": 0.8,
+      "description": "The larger metal piece is the cathode and holds the chip."
+    },
+    {
+      "name": "Lead A (anode)",
+      "shape": "cylinder",
+      "at": [
+        -2.5,
+        -8,
+        0
+      ],
+      "color": "#b8b8b8",
+      "layer": 0,
+      "radius": 0.6,
+      "height": 16,
+      "metal": 0.9
+    },
+    {
+      "name": "Lead K (cathode)",
+      "shape": "cylinder",
+      "at": [
+        2.5,
+        -7,
+        0
+      ],
+      "color": "#b8b8b8",
+      "layer": 0,
+      "radius": 0.6,
+      "height": 14,
+      "metal": 0.9
+    }
+  ],
+  "model": {
+    "type": "led",
+    "forwardVoltage": 3,
+    "ratedCurrentA": 0.02,
+    "burnFactor": 3,
+    "color": "blue"
+  },
+  "info": {
+    "summary": "A blue light-emitting diode. It lights when current flows from anode to cathode and is destroyed by too much current.",
+    "uses": [
+      "Indicator lights",
+      "Displays",
+      "Lighting"
+    ],
+    "howItWorks": "Current across the junction releases energy as light. The forward voltage is nearly constant, so the current must be limited by a series resistor.",
+    "howToUse": "Always add a series resistor. R = (supply − 3) ÷ 0.02 gives a safe value for a 20 mA LED."
+  }
+}

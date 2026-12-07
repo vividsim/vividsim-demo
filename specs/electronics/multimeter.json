@@ -1,0 +1,71 @@
+{
+  "labType": "electronics",
+  "schemaVersion": 1,
+  "editable": [],
+  "pins": [],
+  "status": "verified",
+  "id": "multimeter",
+  "kind": "instrument",
+  "name": "Multimeter",
+  "category": "Instrument",
+  "parts": [
+    {
+      "name": "Body",
+      "shape": "box",
+      "at": [
+        0,
+        10,
+        0
+      ],
+      "color": "#facc15",
+      "layer": 1,
+      "size": [
+        50,
+        20,
+        70
+      ],
+      "description": "The instrument housing."
+    },
+    {
+      "name": "Display",
+      "shape": "plate",
+      "at": [
+        0,
+        20.5,
+        -12
+      ],
+      "color": "#1f2937",
+      "layer": 2,
+      "size": [
+        38,
+        1,
+        26
+      ],
+      "description": "The readout screen."
+    },
+    {
+      "name": "Dial",
+      "shape": "cylinder",
+      "at": [
+        0,
+        22,
+        20
+      ],
+      "color": "#111827",
+      "layer": 2,
+      "radius": 8,
+      "height": 4
+    }
+  ],
+  "model": {
+    "type": "multimeter"
+  },
+  "info": {
+    "summary": "Measures voltage, current and resistance. In the lab you touch its probes to two points.",
+    "uses": [
+      "Taking measurements",
+      "Checking a circuit before and after a change"
+    ],
+    "howToUse": "Choose the multimeter tool, then tap two pins to read the voltage between them."
+  }
+}

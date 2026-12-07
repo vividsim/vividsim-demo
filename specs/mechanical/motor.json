@@ -1,0 +1,114 @@
+{
+  "labType": "mechanical",
+  "schemaVersion": 1,
+  "editable": [
+    {
+      "key": "speedRpm",
+      "label": "No-load speed",
+      "unit": "rpm",
+      "min": 100,
+      "max": 6000,
+      "step": 50
+    },
+    {
+      "key": "stallTorque",
+      "label": "Stall torque",
+      "unit": "N·m",
+      "min": 0.1,
+      "max": 20,
+      "step": 0.1
+    }
+  ],
+  "pins": [
+    {
+      "name": "shaft",
+      "at": [
+        0,
+        0,
+        20
+      ]
+    }
+  ],
+  "status": "verified",
+  "id": "motor",
+  "kind": "component",
+  "name": "DC motor",
+  "category": "Drive",
+  "subtitle": "1500 rpm",
+  "parts": [
+    {
+      "name": "Housing",
+      "shape": "cylinder",
+      "at": [
+        0,
+        0,
+        -22
+      ],
+      "color": "#475569",
+      "layer": 1,
+      "radius": 20,
+      "height": 45,
+      "rotate": [
+        90,
+        0,
+        0
+      ],
+      "metal": 0.5,
+      "description": "The motor body holding the windings."
+    },
+    {
+      "name": "End cap",
+      "shape": "cylinder",
+      "at": [
+        0,
+        0,
+        -46
+      ],
+      "color": "#334155",
+      "layer": 2,
+      "radius": 21,
+      "height": 4,
+      "rotate": [
+        90,
+        0,
+        0
+      ]
+    },
+    {
+      "name": "Output shaft",
+      "shape": "cylinder",
+      "at": [
+        0,
+        0,
+        11
+      ],
+      "color": "#cbd5e1",
+      "layer": 3,
+      "radius": 3,
+      "height": 22,
+      "rotate": [
+        90,
+        0,
+        0
+      ],
+      "metal": 0.9,
+      "description": "The shaft that delivers torque."
+    }
+  ],
+  "model": {
+    "type": "motor",
+    "speedRpm": 1500,
+    "stallTorque": 2,
+    "enabled": true,
+    "reverse": false
+  },
+  "info": {
+    "summary": "Turns electrical power into rotation. Speed falls as the load torque rises.",
+    "uses": [
+      "Driving gear trains",
+      "Studying torque and speed"
+    ],
+    "howItWorks": "Speed drops linearly from its no-load value to zero at stall torque.",
+    "howToUse": "Connect its shaft to a gear or shaft and watch the readouts."
+  }
+}

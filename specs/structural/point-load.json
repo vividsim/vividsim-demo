@@ -1,0 +1,87 @@
+{
+  "labType": "structural",
+  "schemaVersion": 1,
+  "editable": [
+    {
+      "key": "fx",
+      "label": "Horizontal force",
+      "unit": "N",
+      "min": -100000,
+      "max": 100000,
+      "step": 100
+    },
+    {
+      "key": "fy",
+      "label": "Vertical force",
+      "unit": "N",
+      "min": -100000,
+      "max": 100000,
+      "step": 100
+    }
+  ],
+  "pins": [
+    {
+      "name": "base",
+      "at": [
+        0,
+        0,
+        0
+      ]
+    }
+  ],
+  "status": "verified",
+  "id": "point-load",
+  "kind": "component",
+  "name": "Point load",
+  "category": "Load",
+  "subtitle": "1 kN",
+  "parts": [
+    {
+      "name": "Arrow shaft",
+      "shape": "cylinder",
+      "at": [
+        0,
+        140,
+        0
+      ],
+      "color": "#dc2626",
+      "layer": 1,
+      "radius": 14,
+      "height": 200,
+      "description": "The arrow shows the direction of the force."
+    },
+    {
+      "name": "Arrow head",
+      "shape": "cone",
+      "at": [
+        0,
+        25,
+        0
+      ],
+      "color": "#dc2626",
+      "layer": 2,
+      "radius": 40,
+      "height": 70,
+      "rotate": [
+        180,
+        0,
+        0
+      ]
+    }
+  ],
+  "model": {
+    "type": "load",
+    "fx": 0,
+    "fy": -1000,
+    "mz": 0
+  },
+  "info": {
+    "summary": "A force applied at a joint.",
+    "uses": [
+      "Weights",
+      "Wind or vehicle loads"
+    ],
+    "howItWorks": "Loads enter the stiffness equations at the joint. Negative vertical force pushes down.",
+    "howToUse": "Attach it to a joint and set its size in the inspector."
+  }
+}

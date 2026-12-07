@@ -1,0 +1,111 @@
+{
+  "labType": "electronics",
+  "schemaVersion": 1,
+  "editable": [],
+  "pins": [
+    {
+      "name": "a",
+      "at": [
+        -7,
+        10,
+        0
+      ]
+    },
+    {
+      "name": "b",
+      "at": [
+        7,
+        10,
+        0
+      ]
+    }
+  ],
+  "status": "verified",
+  "id": "switch",
+  "kind": "component",
+  "name": "Switch",
+  "category": "Control",
+  "subtitle": "SPST",
+  "parts": [
+    {
+      "name": "Base",
+      "shape": "box",
+      "at": [
+        0,
+        3,
+        0
+      ],
+      "color": "#334155",
+      "layer": 1,
+      "size": [
+        20,
+        6,
+        12
+      ],
+      "description": "The insulating housing."
+    },
+    {
+      "name": "Contact A",
+      "shape": "cylinder",
+      "at": [
+        -7,
+        8,
+        0
+      ],
+      "color": "#b8b8b8",
+      "layer": 2,
+      "radius": 1.8,
+      "height": 4,
+      "metal": 0.9
+    },
+    {
+      "name": "Contact B",
+      "shape": "cylinder",
+      "at": [
+        7,
+        8,
+        0
+      ],
+      "color": "#b8b8b8",
+      "layer": 2,
+      "radius": 1.8,
+      "height": 4,
+      "metal": 0.9
+    },
+    {
+      "name": "Lever",
+      "shape": "box",
+      "at": [
+        0,
+        11,
+        0
+      ],
+      "color": "#dc2626",
+      "layer": 3,
+      "size": [
+        16,
+        1.5,
+        3
+      ],
+      "rotate": [
+        0,
+        0,
+        12
+      ],
+      "description": "Closing the lever joins the two contacts so current can flow."
+    }
+  ],
+  "model": {
+    "type": "switch",
+    "closed": false,
+    "onResistance": 0.01
+  },
+  "info": {
+    "summary": "Opens or closes a circuit path by hand.",
+    "uses": [
+      "Turning loads on and off",
+      "Building logic by hand"
+    ],
+    "howToUse": "Tap the switch in the lab to toggle it. Open means no current flows."
+  }
+}

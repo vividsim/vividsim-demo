@@ -1,0 +1,117 @@
+{
+  "labType": "electronics",
+  "schemaVersion": 1,
+  "editable": [
+    {
+      "key": "resistance",
+      "label": "Hot resistance",
+      "unit": "Ω",
+      "min": 5,
+      "max": 1000,
+      "log": true
+    },
+    {
+      "key": "ratedPowerW",
+      "label": "Power rating",
+      "unit": "W",
+      "min": 0.1,
+      "max": 25,
+      "step": 0.1
+    }
+  ],
+  "pins": [
+    {
+      "name": "a",
+      "at": [
+        0,
+        -2,
+        0
+      ]
+    },
+    {
+      "name": "b",
+      "at": [
+        6,
+        5,
+        0
+      ]
+    }
+  ],
+  "status": "verified",
+  "id": "bulb",
+  "kind": "component",
+  "name": "Light bulb",
+  "category": "Load",
+  "subtitle": "1 W",
+  "parts": [
+    {
+      "name": "Glass",
+      "shape": "sphere",
+      "at": [
+        0,
+        16,
+        0
+      ],
+      "color": "#fef9c3",
+      "layer": 3,
+      "radius": 11,
+      "opacity": 0.45,
+      "description": "A sealed glass envelope."
+    },
+    {
+      "name": "Filament",
+      "shape": "torus",
+      "at": [
+        0,
+        15,
+        0
+      ],
+      "color": "#f59e0b",
+      "layer": 2,
+      "radius": 4,
+      "tube": 0.5,
+      "description": "A thin filament that glows when heated by current."
+    },
+    {
+      "name": "Base",
+      "shape": "cylinder",
+      "at": [
+        0,
+        4.5,
+        0
+      ],
+      "color": "#9aa0a6",
+      "layer": 1,
+      "radius": 6,
+      "height": 9,
+      "metal": 0.8
+    },
+    {
+      "name": "Contact",
+      "shape": "cylinder",
+      "at": [
+        0,
+        -1,
+        0
+      ],
+      "color": "#b8b8b8",
+      "layer": 1,
+      "radius": 2.5,
+      "height": 2,
+      "metal": 0.9
+    }
+  ],
+  "model": {
+    "type": "bulb",
+    "resistance": 100,
+    "ratedPowerW": 1
+  },
+  "info": {
+    "summary": "A resistive load that glows brighter as power rises and burns out if overdriven.",
+    "uses": [
+      "A visible load",
+      "Comparing series and parallel brightness"
+    ],
+    "howToUse": "Watch brightness change as you add bulbs in series or parallel."
+  }
+}

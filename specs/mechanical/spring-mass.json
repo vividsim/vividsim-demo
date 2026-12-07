@@ -1,0 +1,120 @@
+{
+  "labType": "mechanical",
+  "schemaVersion": 1,
+  "editable": [
+    {
+      "key": "mass",
+      "label": "Mass",
+      "unit": "kg",
+      "min": 0.1,
+      "max": 20,
+      "step": 0.1
+    },
+    {
+      "key": "stiffness",
+      "label": "Stiffness",
+      "unit": "N/m",
+      "min": 10,
+      "max": 5000,
+      "log": true
+    },
+    {
+      "key": "damping",
+      "label": "Damping",
+      "unit": "N·s/m",
+      "min": 0,
+      "max": 20,
+      "step": 0.1
+    }
+  ],
+  "pins": [
+    {
+      "name": "anchor",
+      "at": [
+        0,
+        44,
+        0
+      ]
+    },
+    {
+      "name": "shaft",
+      "at": [
+        0,
+        -20,
+        0
+      ]
+    }
+  ],
+  "status": "verified",
+  "id": "spring-mass",
+  "kind": "component",
+  "name": "Spring and mass",
+  "category": "Dynamics",
+  "subtitle": "100 N/m",
+  "parts": [
+    {
+      "name": "Spring",
+      "shape": "torus",
+      "at": [
+        0,
+        20,
+        0
+      ],
+      "color": "#16a34a",
+      "layer": 1,
+      "radius": 10,
+      "tube": 1.5,
+      "metal": 0.6,
+      "description": "Pulls back in proportion to how far it is stretched."
+    },
+    {
+      "name": "Mass",
+      "shape": "box",
+      "at": [
+        0,
+        -10,
+        0
+      ],
+      "color": "#475569",
+      "layer": 2,
+      "size": [
+        30,
+        20,
+        30
+      ],
+      "description": "The mass that moves."
+    },
+    {
+      "name": "Anchor",
+      "shape": "box",
+      "at": [
+        0,
+        42,
+        0
+      ],
+      "color": "#64748b",
+      "layer": 3,
+      "size": [
+        40,
+        4,
+        40
+      ]
+    }
+  ],
+  "model": {
+    "type": "spring-mass",
+    "mass": 1,
+    "stiffness": 100,
+    "damping": 0.5,
+    "x0": 0.05
+  },
+  "info": {
+    "summary": "A mass on a spring that oscillates. Period depends on mass and stiffness.",
+    "uses": [
+      "Vibration",
+      "Suspension"
+    ],
+    "howItWorks": "Period T = 2π √(m ÷ k). Damping makes the motion die away.",
+    "howToUse": "Set the start displacement, press play and compare the period with the formula."
+  }
+}

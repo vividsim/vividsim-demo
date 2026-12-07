@@ -1,0 +1,70 @@
+{
+  "labType": "mechanical",
+  "schemaVersion": 1,
+  "editable": [
+    {
+      "key": "maxTorque",
+      "label": "Torque limit",
+      "unit": "N·m",
+      "min": 1,
+      "max": 500
+    }
+  ],
+  "pins": [
+    {
+      "name": "a",
+      "at": [
+        0,
+        0,
+        -40
+      ]
+    },
+    {
+      "name": "b",
+      "at": [
+        0,
+        0,
+        40
+      ]
+    }
+  ],
+  "status": "verified",
+  "id": "shaft",
+  "kind": "component",
+  "name": "Shaft",
+  "category": "Transmission",
+  "parts": [
+    {
+      "name": "Bar",
+      "shape": "cylinder",
+      "at": [
+        0,
+        0,
+        0
+      ],
+      "color": "#cbd5e1",
+      "layer": 1,
+      "radius": 5,
+      "height": 80,
+      "rotate": [
+        90,
+        0,
+        0
+      ],
+      "metal": 0.9,
+      "description": "A steel bar that carries torque."
+    }
+  ],
+  "model": {
+    "type": "shaft",
+    "maxTorque": 50,
+    "inertia": 0.00001
+  },
+  "info": {
+    "summary": "Joins rotating parts so they turn at the same speed.",
+    "uses": [
+      "Connecting gears and motors"
+    ],
+    "howToUse": "Connect a shaft between two parts with a shaft link."
+  }
+}

@@ -1,0 +1,51 @@
+{
+  "labType": "structural",
+  "schemaVersion": 1,
+  "editable": [],
+  "pins": [],
+  "status": "verified",
+  "id": "displacement-probe",
+  "kind": "instrument",
+  "name": "Displacement probe",
+  "category": "Instrument",
+  "parts": [
+    {
+      "name": "Stem",
+      "shape": "cylinder",
+      "at": [
+        0,
+        80,
+        0
+      ],
+      "color": "#94a3b8",
+      "layer": 1,
+      "radius": 12,
+      "height": 160,
+      "metal": 0.8,
+      "description": "A dial gauge that reads how far a joint moves."
+    },
+    {
+      "name": "Dial",
+      "shape": "cylinder",
+      "at": [
+        0,
+        170,
+        0
+      ],
+      "color": "#1e293b",
+      "layer": 2,
+      "radius": 45,
+      "height": 20
+    }
+  ],
+  "model": {
+    "type": "displacement-probe"
+  },
+  "info": {
+    "summary": "Reads how far a joint moves under load.",
+    "uses": [
+      "Checking deflection limits"
+    ],
+    "howToUse": "Pick it, then tap a joint."
+  }
+}

@@ -1,0 +1,140 @@
+{
+  "labType": "electronics",
+  "schemaVersion": 1,
+  "editable": [
+    {
+      "key": "capacitance",
+      "label": "Capacitance",
+      "unit": "µF",
+      "min": 1e-7,
+      "max": 0.01,
+      "log": true,
+      "series": "E6",
+      "displayScale": 1000000
+    },
+    {
+      "key": "maxVoltage",
+      "label": "Voltage rating",
+      "unit": "V",
+      "min": 6,
+      "max": 100
+    }
+  ],
+  "pins": [
+    {
+      "name": "+",
+      "at": [
+        2.5,
+        -12,
+        0
+      ],
+      "polarity": "+"
+    },
+    {
+      "name": "-",
+      "at": [
+        -2.5,
+        -12,
+        0
+      ],
+      "polarity": "-"
+    }
+  ],
+  "status": "verified",
+  "id": "electrolytic-capacitor",
+  "kind": "component",
+  "name": "Electrolytic capacitor",
+  "category": "Passive",
+  "subtitle": "100 µF",
+  "parts": [
+    {
+      "name": "Can",
+      "shape": "cylinder",
+      "at": [
+        0,
+        6.5,
+        0
+      ],
+      "color": "#1f3a5f",
+      "layer": 1,
+      "radius": 6,
+      "height": 13,
+      "description": "An aluminium can holding foil plates soaked in electrolyte."
+    },
+    {
+      "name": "Polarity stripe",
+      "shape": "box",
+      "at": [
+        -5.8,
+        6.5,
+        0
+      ],
+      "color": "#d9d9d9",
+      "layer": 2,
+      "size": [
+        1.5,
+        11,
+        3
+      ],
+      "description": "The stripe marks the negative lead. Connecting it backwards can destroy the part."
+    },
+    {
+      "name": "Top vent",
+      "shape": "cylinder",
+      "at": [
+        0,
+        13.2,
+        0
+      ],
+      "color": "#8a8f98",
+      "layer": 3,
+      "radius": 6.1,
+      "height": 0.6,
+      "metal": 0.7
+    },
+    {
+      "name": "Lead +",
+      "shape": "cylinder",
+      "at": [
+        2.5,
+        -6,
+        0
+      ],
+      "color": "#b8b8b8",
+      "layer": 0,
+      "radius": 0.6,
+      "height": 12,
+      "metal": 0.9
+    },
+    {
+      "name": "Lead -",
+      "shape": "cylinder",
+      "at": [
+        -2.5,
+        -6,
+        0
+      ],
+      "color": "#b8b8b8",
+      "layer": 0,
+      "radius": 0.6,
+      "height": 12,
+      "metal": 0.9
+    }
+  ],
+  "model": {
+    "type": "electrolytic",
+    "capacitance": 0.0001,
+    "maxVoltage": 25,
+    "esr": 0.1
+  },
+  "info": {
+    "summary": "A large-value polarised capacitor. It must be connected the right way round.",
+    "uses": [
+      "Power supply smoothing",
+      "Audio coupling",
+      "Energy storage for short bursts"
+    ],
+    "howItWorks": "A very thin oxide layer on aluminium foil forms the dielectric, giving high capacitance in a small can. Reverse voltage breaks the oxide down and the part fails.",
+    "howToUse": "Connect + to the more positive side. Choose a voltage rating comfortably above the supply."
+  }
+}

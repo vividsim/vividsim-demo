@@ -1,0 +1,41 @@
+{
+  "labType": "structural",
+  "schemaVersion": 1,
+  "editable": [],
+  "pins": [],
+  "status": "verified",
+  "id": "load-cell",
+  "kind": "instrument",
+  "name": "Load cell",
+  "category": "Instrument",
+  "parts": [
+    {
+      "name": "Body",
+      "shape": "box",
+      "at": [
+        0,
+        0,
+        0
+      ],
+      "color": "#64748b",
+      "layer": 1,
+      "size": [
+        100,
+        40,
+        40
+      ],
+      "metal": 0.6,
+      "description": "A cell that reads the force carried by a member or support."
+    }
+  ],
+  "model": {
+    "type": "load-cell"
+  },
+  "info": {
+    "summary": "Reads the force carried by a member or support reaction.",
+    "uses": [
+      "Checking reactions against hand calculations"
+    ],
+    "howToUse": "Pick it, then tap a member or support."
+  }
+}

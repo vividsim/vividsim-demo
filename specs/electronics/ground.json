@@ -1,0 +1,94 @@
+{
+  "labType": "electronics",
+  "schemaVersion": 1,
+  "editable": [],
+  "pins": [
+    {
+      "name": "g",
+      "at": [
+        0,
+        8,
+        0
+      ]
+    }
+  ],
+  "status": "verified",
+  "id": "ground",
+  "kind": "component",
+  "name": "Ground",
+  "category": "Reference",
+  "subtitle": "0 V",
+  "parts": [
+    {
+      "name": "Stem",
+      "shape": "cylinder",
+      "at": [
+        0,
+        4,
+        0
+      ],
+      "color": "#374151",
+      "layer": 1,
+      "radius": 0.8,
+      "height": 8
+    },
+    {
+      "name": "Bar 1",
+      "shape": "box",
+      "at": [
+        0,
+        0.5,
+        0
+      ],
+      "color": "#374151",
+      "layer": 2,
+      "size": [
+        14,
+        1,
+        1.5
+      ]
+    },
+    {
+      "name": "Bar 2",
+      "shape": "box",
+      "at": [
+        0,
+        -1.5,
+        0
+      ],
+      "color": "#374151",
+      "layer": 2,
+      "size": [
+        9,
+        1,
+        1.5
+      ]
+    },
+    {
+      "name": "Bar 3",
+      "shape": "box",
+      "at": [
+        0,
+        -3.5,
+        0
+      ],
+      "color": "#374151",
+      "layer": 2,
+      "size": [
+        4,
+        1,
+        1.5
+      ]
+    }
+  ],
+  "model": {
+    "type": "ground"
+  },
+  "info": {
+    "summary": "The 0 V reference every voltage is measured against.",
+    "uses": [
+      "Defining the reference node"
+    ],
+    "howToUse": "Connect one ground to the negative side of your source. Without a reference some readings are undefined."
+  }
+}

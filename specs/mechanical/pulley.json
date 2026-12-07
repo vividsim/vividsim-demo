@@ -1,0 +1,92 @@
+{
+  "labType": "mechanical",
+  "schemaVersion": 1,
+  "editable": [
+    {
+      "key": "diameter",
+      "label": "Diameter",
+      "unit": "mm",
+      "min": 20,
+      "max": 200,
+      "step": 5
+    }
+  ],
+  "pins": [
+    {
+      "name": "shaft",
+      "at": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "name": "belt",
+      "at": [
+        30,
+        0,
+        0
+      ]
+    }
+  ],
+  "status": "verified",
+  "id": "pulley",
+  "kind": "component",
+  "name": "Pulley",
+  "category": "Transmission",
+  "subtitle": "60 mm",
+  "parts": [
+    {
+      "name": "Wheel",
+      "shape": "cylinder",
+      "at": [
+        0,
+        0,
+        0
+      ],
+      "color": "#475569",
+      "layer": 1,
+      "radius": 30,
+      "height": 12,
+      "rotate": [
+        90,
+        0,
+        0
+      ],
+      "metal": 0.5,
+      "description": "A grooved wheel that carries a belt."
+    },
+    {
+      "name": "Hub",
+      "shape": "cylinder",
+      "at": [
+        0,
+        0,
+        0
+      ],
+      "color": "#cbd5e1",
+      "layer": 2,
+      "radius": 5,
+      "height": 16,
+      "rotate": [
+        90,
+        0,
+        0
+      ],
+      "metal": 0.9
+    }
+  ],
+  "model": {
+    "type": "pulley",
+    "diameter": 60,
+    "inertia": 0.00001
+  },
+  "info": {
+    "summary": "Transfers motion between shafts by a belt. Speed ratio equals the diameter ratio.",
+    "uses": [
+      "Belt drives",
+      "Speed reduction"
+    ],
+    "howToUse": "Link two pulleys with a belt connection."
+  }
+}

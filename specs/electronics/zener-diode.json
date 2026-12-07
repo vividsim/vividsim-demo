@@ -1,0 +1,142 @@
+{
+  "labType": "electronics",
+  "schemaVersion": 1,
+  "editable": [
+    {
+      "key": "zenerVoltage",
+      "label": "Zener voltage",
+      "unit": "V",
+      "min": 2.4,
+      "max": 36,
+      "step": 0.1
+    },
+    {
+      "key": "ratedPowerW",
+      "label": "Power rating",
+      "unit": "W",
+      "min": 0.25,
+      "max": 5,
+      "step": 0.25
+    }
+  ],
+  "pins": [
+    {
+      "name": "A",
+      "at": [
+        -17,
+        0,
+        0
+      ],
+      "polarity": "+"
+    },
+    {
+      "name": "K",
+      "at": [
+        17,
+        0,
+        0
+      ],
+      "polarity": "-"
+    }
+  ],
+  "status": "verified",
+  "id": "zener-diode",
+  "kind": "component",
+  "name": "Zener diode",
+  "category": "Semiconductor",
+  "subtitle": "5.1 V",
+  "parts": [
+    {
+      "name": "Body",
+      "shape": "cylinder",
+      "at": [
+        0,
+        0,
+        0
+      ],
+      "color": "#c97a3a",
+      "layer": 1,
+      "radius": 2,
+      "height": 7,
+      "rotate": [
+        0,
+        0,
+        90
+      ],
+      "description": "A glass body around the junction."
+    },
+    {
+      "name": "Cathode band",
+      "shape": "cylinder",
+      "at": [
+        2.5,
+        0,
+        0
+      ],
+      "color": "#111111",
+      "layer": 2,
+      "radius": 2.2,
+      "height": 1.2,
+      "rotate": [
+        0,
+        0,
+        90
+      ]
+    },
+    {
+      "name": "Lead A",
+      "shape": "cylinder",
+      "at": [
+        -13,
+        0,
+        0
+      ],
+      "color": "#b8b8b8",
+      "layer": 0,
+      "radius": 0.6,
+      "height": 14,
+      "rotate": [
+        0,
+        0,
+        90
+      ],
+      "metal": 0.9,
+      "description": "A thin metal lead that connects the part to the circuit."
+    },
+    {
+      "name": "Lead B",
+      "shape": "cylinder",
+      "at": [
+        13,
+        0,
+        0
+      ],
+      "color": "#b8b8b8",
+      "layer": 0,
+      "radius": 0.6,
+      "height": 14,
+      "rotate": [
+        0,
+        0,
+        90
+      ],
+      "metal": 0.9
+    }
+  ],
+  "model": {
+    "type": "zener",
+    "zenerVoltage": 5.1,
+    "ratedPowerW": 0.5,
+    "forwardVoltage": 0.7
+  },
+  "info": {
+    "summary": "Conducts in reverse at a fixed voltage, which makes it a simple voltage reference.",
+    "uses": [
+      "Voltage regulation",
+      "Overvoltage clamping",
+      "Reference voltages"
+    ],
+    "howItWorks": "In reverse bias past its zener voltage the junction conducts and holds the voltage nearly constant.",
+    "howToUse": "Connect it in reverse across the load with a series resistor limiting current."
+  }
+}

@@ -1,0 +1,1 @@
+export default function Loading() { return <main className="screen"><div className="stack"><div className="part-card--skeleton" style={{ height: 40, borderRadius: 12 }} /><div className="part-card--skeleton" style={{ height: 110, borderRadius: 16 }} /><div className="part-card--skeleton" style={{ height: 110, borderRadius: 16 }} /></div></main>; }

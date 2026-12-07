@@ -1,0 +1,53 @@
+{
+  "labType": "mechanical",
+  "schemaVersion": 1,
+  "editable": [],
+  "pins": [],
+  "status": "verified",
+  "id": "tachometer",
+  "kind": "instrument",
+  "name": "Tachometer",
+  "category": "Instrument",
+  "parts": [
+    {
+      "name": "Body",
+      "shape": "box",
+      "at": [
+        0,
+        8,
+        0
+      ],
+      "color": "#facc15",
+      "layer": 1,
+      "size": [
+        40,
+        16,
+        40
+      ],
+      "description": "The meter housing."
+    },
+    {
+      "name": "Dial",
+      "shape": "cylinder",
+      "at": [
+        0,
+        17,
+        0
+      ],
+      "color": "#111827",
+      "layer": 2,
+      "radius": 12,
+      "height": 3
+    }
+  ],
+  "model": {
+    "type": "tachometer"
+  },
+  "info": {
+    "summary": "Reads rotational speed of a part.",
+    "uses": [
+      "Checking results against hand calculations"
+    ],
+    "howToUse": "Pick the meter, then tap the part you want to measure."
+  }
+}
