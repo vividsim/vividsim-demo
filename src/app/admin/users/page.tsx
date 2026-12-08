@@ -2,7 +2,8 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { requireStaff, hasRole } from "@/lib/auth";
 import { createClient } from "@/lib/supabase/server";
-import { Empty, relTime } from "@/components/ui";
+import { Empty } from "@/components/ui";
+import { relTime } from "@/lib/time";
 import UserRow from "@/components/admin/UserRow";
 import type { Profile } from "@/lib/types";
 
