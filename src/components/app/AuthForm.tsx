@@ -54,7 +54,7 @@ export default function AuthForm({ mode }: { mode: "login" | "signup" }) {
   }
   async function forgot() {
     if (!/^\S+@\S+\.\S+$/.test(email)) return setErr("Enter your email above first.");
-    const { error } = await createClient().auth.resetPasswordForEmail(email, { redirectTo: `${location.origin}/auth/callback?next=/settings` });
+    const { error } = await createClient().auth.resetPasswordForEmail(email, { redirectTo: `${location.origin}/auth/callback?next=/reset-password` });
     if (error) setErr(error.message); else setInfo("If that email has an account, a reset link is on its way.");
   }
 
