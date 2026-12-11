@@ -6,7 +6,7 @@ const BASE = "https://generativelanguage.googleapis.com/v1beta/models";
 export class GeminiProvider implements AIProvider {
   readonly name = "gemini";
   private key = process.env.GEMINI_API_KEY;
-  private model = process.env.GEMINI_MODEL || "gemini-2.5-flash";
+  private model = process.env.GEMINI_MODEL || "gemini-3.5-flash-lite";
 
     /** 2.5 Flash "thinks" before answering and thinking tokens count against maxOutputTokens, which truncates JSON. Turn it off for Flash. */
   private thinking(): { thinkingConfig?: { thinkingBudget: number } } {
